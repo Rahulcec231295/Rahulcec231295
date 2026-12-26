@@ -88,3 +88,11 @@ A responsive personal portfolio showcasing my skills, projects, resume and conta
 🔥 GitHub Contribution Streak
 
 [![GitHub Streak](https://streak-stats.demolab.com/?user=Rahulcec231295&theme=tokyonight)](https://git.io/streak-stats)
+
+🖥️ Project Screenshots
+
+ Homepage
+![SpamGuard AI Homepage](images/home.png)
+
+Prediction Result
+![SpamGuard AI Prediction Result](images/prediction-result.png)
