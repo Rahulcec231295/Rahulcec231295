@@ -35,21 +35,28 @@ Currently Exploring:-
 - Frontend Development
 - Machine Learning
 
-📂 Featured Projects
 
-1. SpamGuard AI – Spam Email Classifier
+🚀 Featured Projects
 
-A machine learning-based application that classifies text messages as Spam or Not Spam using TF-IDF and Multinomial Naive Bayes.
+ 1. SpamGuard AI – Spam Email Classifier
 
-- [Live Project](https://spamguard-ai-5ytf.onrender.com)
-- [GitHub Repository](https://github.com/Rahulcec231295/SpamGuard-AI)
+An ML-powered application that detects spam messages using Python, TF-IDF and Multinomial Naive Bayes.
 
-2. Personal Developer Portfolio
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge&logo=render)](https://spamguard-ai-5ytf.onrender.com)
+[![GitHub Repo](https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge&logo=github)](https://github.com/Rahulcec231295/SpamGuard-AI)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine-Learning-orange?style=flat-square)
 
-A responsive personal portfolio showcasing my skills, projects, and contact information.
+ 2. Personal Developer Portfolio
 
-- [Visit Portfolio](https://rahulcec231295.github.io/Rahul-Portfolio/)
-- [GitHub Repository](https://github.com/Rahulcec231295/Rahul-Portfolio)
+A responsive personal portfolio showcasing my skills, projects, resume and contact information.
+
+[![Live Portfolio](https://img.shields.io/badge/Live-Portfolio-blue?style=for-the-badge&logo=githubpages)](https://rahulcec231295.github.io/Rahul-Portfolio/)
+[![GitHub Repo](https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge&logo=github)](https://github.com/Rahulcec231295/Rahul-Portfolio)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
 
 📫 Connect With Me
 
@@ -60,8 +67,6 @@ A responsive personal portfolio showcasing my skills, projects, and contact info
 
 
 ⭐ Thanks for visiting my GitHub profile!
-
----
 
 ---
 
