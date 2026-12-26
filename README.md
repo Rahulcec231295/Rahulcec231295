@@ -57,3 +57,13 @@ A responsive personal portfolio showcasing my skills, projects, and contact info
 
 
 ⭐ Thanks for visiting my GitHub profile!
+
+---
+
+📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Rahulcec231295&show_icons=true&theme=tokyonight)
+
+💻 Most Used Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Rahulcec231295&layout=compact&theme=tokyonight)
