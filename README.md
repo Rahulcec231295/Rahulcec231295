@@ -1,4 +1,9 @@
 
+<p align="center">
+  <img src="github-banner.png" width="100%" alt="Rahul - Aspiring Frontend Developer">
+</p>
+
+
 ![Profile Views](https://komarev.com/ghpvc/?username=Rahulcec231295&label=PROFILE+VISITORS&color=blueviolet&style=flat-square)
 
 # Hi there, I'm Rahul! 👋
