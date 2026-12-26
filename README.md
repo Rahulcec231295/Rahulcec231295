@@ -91,8 +91,8 @@ A responsive personal portfolio showcasing my skills, projects, resume and conta
 
 🖥️ Project Screenshots
 
- Homepage
-![SpamGuard AI Homepage](images/home.png)
+Homepage
+![SpamGuard AI Homepage](./home.png)
 
 Prediction Result
-![SpamGuard AI Prediction Result](images/prediction-result.png)
+![SpamGuard AI Prediction Result](./prediction-result.png)
