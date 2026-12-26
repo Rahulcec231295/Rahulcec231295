@@ -69,3 +69,9 @@ A responsive personal portfolio showcasing my skills, projects, and contact info
 💻 Most Used Languages
 
 ![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Rahulcec231295&layout=compact&theme=tokyonight)
+
+---
+
+🔥 GitHub Contribution Streak
+
+[![GitHub Streak](https://streak-stats.demolab.com/?user=Rahulcec231295&theme=tokyonight)](https://git.io/streak-stats)
